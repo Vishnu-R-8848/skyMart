@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@font-face {
+    font-family: "SkyMart";
+    src: url("/8vlH7w4qzmVxm2BL9G78HEY.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "SkyMart";
+    src: url("/rP2Hp2ywxg089UriCZOIHTWEBIw.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: "SkyMart", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --color-primary: #c8f401;
+    --color-gray: #707070;
+    --color-gray-border: #e5e7eb;
+    --color-dark-black: #0d0d0d;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    background: #090909;
+    font-family: "SkyMart", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
