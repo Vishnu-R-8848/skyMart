@@ -72,7 +72,7 @@ export const fetchProductsApi = async (signal) => {
 };
 
 export const fetchCategoriesApi = async () => {
-  return APP_CATEGORIES.map(({ apiSlugs, ...category }) => category);
+  return APP_CATEGORIES.map(({ slug, name, icon }) => ({ slug, name, icon }));
 };
 
 export const fetchProductsByCategoryApi = async (categorySlug, signal) => {

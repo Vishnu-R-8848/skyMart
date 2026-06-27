@@ -35,7 +35,9 @@ const getGreeting = () => {
   return { label: "Good night", emoji: "✨" };
 };
 
-const StatCard = ({ icon: Icon, value, title, subtitle, color }) => {
+const StatCard = ({ icon, value, title, subtitle, color }) => {
+  const Icon = icon;
+
   return (
     <article className="rounded-[24px] border border-white bg-white/[0.015] p-6 transition hover:border-primary/70">
       <div className="flex items-center gap-4">
@@ -60,7 +62,7 @@ const StatCard = ({ icon: Icon, value, title, subtitle, color }) => {
 const ProductWhitePanel = ({
   title,
   subtitle,
-  icon: Icon,
+  icon,
   products = [],
   seeAllPath,
   onOpenProduct,
@@ -68,6 +70,7 @@ const ProductWhitePanel = ({
   isProductAdded,
 }) => {
   const navigate = useNavigate();
+  const Icon = icon;
 
   return (
     <section className="overflow-hidden rounded-[28px] bg-white p-6 text-black shadow-[0_28px_90px_rgba(0,0,0,0.28)]">
@@ -145,7 +148,9 @@ const ProductWhitePanel = ({
   );
 };
 
-const FeatureCard = ({ icon: Icon, title, subtitle, color }) => {
+const FeatureCard = ({ icon, title, subtitle, color }) => {
+  const Icon = icon;
+
   return (
     <article className="rounded-[20px] border border-white bg-white/[0.015] p-6">
       <div className="flex items-center gap-4">
